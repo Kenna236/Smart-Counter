@@ -1,0 +1,93 @@
+:root {
+    --bg: linear-gradient(135deg, #1e7242, #2a5298);
+    --text: #fff;
+    --button-bg: #3368a4;
+    --button-hover: #366fcf;
+}
+
+body.dark {
+    --bg: linear-gradient(135deg, #222, #111);
+    --text: #eee;
+    --button-bg: #555;
+    --button-hover: #777;
+}
+
+body {
+    margin: 0;
+    height: 100vh;
+    font-family: "Poppins", sans-serif;
+    color: var(--text);
+    background: var(--bg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.5s, color 0.5s;
+}
+
+.container {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 2rem 3rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    width: 90%;
+    max-width: 450px;
+}
+
+h1 {
+    margin-bottom: 0.5em;
+}
+
+#countLabel {
+    display: block;
+    font-size: 6rem;
+    font-weight: 600;
+    margin: 1rem 0;
+    transition: color 0.3s, transform 0.2s;
+}
+
+#countLabel.bump {
+    transform: scale(1.1);
+}
+
+.buttons {
+    padding: 10px 20px;
+    font-size: 1.1em;
+    color: white;
+    background-color: var(--button-bg);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.25s, transform 0.15s;
+    margin: 0.3em;
+}
+
+.buttons:hover {
+    background-color: var(--button-hover);
+}
+
+.buttons:active {
+    transform: scale(0.95);
+}
+
+.controls,
+.options {
+    margin-top: 1em;
+}
+
+.options label {
+    margin: 0 0.5em;
+}
+
+input[type="number"] {
+    padding: 6px;
+    border-radius: 5px;
+    border: none;
+    text-align: center;
+    width: 70px;
+}
+
+.small {
+    font-size: 0.9em;
+    padding: 6px 12px;
+}
