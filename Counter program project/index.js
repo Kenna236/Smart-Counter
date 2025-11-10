@@ -45,16 +45,17 @@ applyStart.onclick = () => {
   updateDisplay();
 };
 
-// Keyboard support
+
 document.addEventListener("keydown", (e) => {
   if (e.key === "ArrowUp") increaseBtn.click();
   if (e.key === "ArrowDown") decreaseBtn.click();
   if (e.key === "0") resetBtn.click();
 });
 
-// Theme toggle
+
 themeToggle.onclick = () => {
   darkMode = !darkMode;
   document.body.classList.toggle("dark");
   localStorage.setItem("darkMode", darkMode);
 };
+
